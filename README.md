@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.pushpadangi.com.np/"><img src="https://img.shields.io/badge/Portfolio-pushpadangi.com.np-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Pushpa Raj Dangi portfolio website"/></a>
   <a href="https://linkedin.com/in/pushpa-raj-dangi"><img src="https://img.shields.io/badge/LinkedIn-Pushpa%20Raj%20Dangi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Pushpa Raj Dangi on LinkedIn"/></a>
-  <a href="https://www.youtube.com/@codewithpushpa?sub_confirmation=1"><img src="https://img.shields.io/youtube/channel/subscribers/UC1k41FltPIePF9yrWR-GKZw?style=for-the-badge&logo=youtube&label=Code%20with%20Pushpa&color=FF0000" alt="Code with Pushpa YouTube channel"/></a>
+  <a href="https://www.youtube.com/@codewithpushpa?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Code%20with%20Pushpa-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Code with Pushpa YouTube channel"/></a>
   <a href="https://www.pushpadangi.com.np/cv.pdf"><img src="https://img.shields.io/badge/Download-CV-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Pushpa Raj Dangi CV"/></a>
 </p>
 
