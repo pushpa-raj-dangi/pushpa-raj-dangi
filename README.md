@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Senior full-stack software engineer from Kathmandu, Nepal with ~7 years of experience building fintech, CRM and SaaS products with ASP.NET Core, C#, Node.js, Next.js, React and Angular.</b><br/>
-  Open to remote roles and relocation to the EU (Germany, Netherlands).
+  Open to remote roles.
 </p>
 
 <p align="center">
